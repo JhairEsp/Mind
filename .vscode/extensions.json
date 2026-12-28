@@ -1,0 +1,20 @@
+{
+  "recommendations": [
+    "azemoh.one-monokai",
+    "catppuccin.catppuccin-vsc",
+    "catppuccin.catppuccin-vsc-icons",
+    "eliverlara.andromeda",
+    "enkia.tokyo-night",
+    "foam.foam-vscode",
+    "github.codespaces",
+    "github.remotehub",
+    "github.vscode-github-actions",
+    "github.vscode-pull-request-github",
+    "gruntfuggly.todo-tree",
+    "josemurilloc.aura-spirit-dracula",
+    "ms-vscode.azure-repos",
+    "ms-vscode.remote-repositories",
+    "mushan.vscode-paste-image",
+    "shd101wyy.markdown-preview-enhanced"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "workbench.colorTheme": "Catppuccin Mocha",
+  "workbench.iconTheme": "catppuccin-mocha",
+  "editor.fontFamily": "'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 12,
+  "editor.lineHeight": 1.65,
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.padding": {
+    "top": 18,
+    "bottom": 18
+  },
+
+  // --- GRÁFICO DE FOAM (Colores neón suaves / Catppuccin Mocha) ---
+  "foam.graph.style": {
+    "background": "#181825",
+    "fontSize": 12,
+    "lineColor": "#45475a",
+    "lineWidth": 1.2,
+    "highlightedForeground": "#cdd6f4",
+    "node": {
+      "note": "#89b4fa",        // Azul suave para tus notas
+      "placeholder": "#f38ba8", // Rosa para enlaces pendientes [[...]]
+      "tag": "#a6e3a1",         // Verde menta para #etiquetas
+      "attachment": "#f9e2af",  // Amarillo pastel para imágenes/PDF
+      "unknown": "#cba6f7"      // Lila para otros tipos
+    }
+  },
+
+  // --- VISTA PREVIA LIMPIA (Markdown Preview Enhanced) ---
+  "markdown-preview-enhanced.previewTheme": "atom-dark.css",
+  "markdown-preview-enhanced.codeBlockTheme": "atom-dark.css",
+  "markdown-preview-enhanced.revealjsTheme": "night.css"
+}
